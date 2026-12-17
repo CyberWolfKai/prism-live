@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T21:57:34Z",
+  "updated": "2026-12-17T21:58:01Z",
   "theme": "Default",
   "signs": {
     "lobby_welcome": "WELCOME TO PRISM",
@@ -84,12 +84,12 @@
       "caption": "",
       "custom": false
     },
-    "dancefloor": {
+    "poster-11": {
       "on": true,
       "caption": "",
       "custom": false
     },
-    "street-hero": {
+    "poster-10": {
       "on": true,
       "caption": "",
       "custom": false
@@ -99,27 +99,27 @@
       "caption": "",
       "custom": false
     },
-    "kai-lobby-portrait": {
+    "poster-09": {
       "on": true,
       "caption": "",
       "custom": false
     },
-    "halos-hoodie": {
+    "poster-12": {
       "on": true,
       "caption": "",
       "custom": false
     },
-    "vip-1": {
+    "poster-13": {
       "on": true,
       "caption": "",
       "custom": false
     },
-    "vip-2": {
+    "poster-14": {
       "on": true,
       "caption": "",
       "custom": false
     },
-    "vip-3": {
+    "poster-15": {
       "on": true,
       "caption": "",
       "custom": false
