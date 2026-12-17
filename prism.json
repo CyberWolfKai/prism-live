@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T22:03:10Z",
+  "updated": "2026-12-17T22:04:33Z",
   "theme": "Default",
   "signs": {
     "lobby_welcome": "WELCOME TO PRISM",
@@ -24,7 +24,7 @@
     "sign_love_is_love": "",
     "cap_lobby_loveislove": "",
     "cap_lobby_stonewall": "",
-    "cap_lounge_transjoy": "",
+    "cap_lounge_transjoy": "TRANS RIGHTS NOW ",
     "cap_halos_prism": "",
     "cap_quiet_prism": "",
     "bb_20": "",
