@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T21:58:01Z",
+  "updated": "2026-12-17T21:59:12Z",
   "theme": "Default",
   "signs": {
     "lobby_welcome": "WELCOME TO PRISM",
@@ -134,5 +134,91 @@
     "decor": true,
     "billboards": true,
     "lasers": true
+  },
+  "extras": {
+    "extra-01": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-02": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-03": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-04": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-05": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-06": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-07": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-08": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-09": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-10": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-11": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    },
+    "extra-12": {
+      "on": false,
+      "spot": "",
+      "size": 1.0,
+      "up": 0.0,
+      "caption": ""
+    }
   }
 }
