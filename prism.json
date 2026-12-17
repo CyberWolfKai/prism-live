@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "updated": "2026-12-17T21:39:07Z",
+  "theme": "Default",
+  "signs": {
+    "lobby_welcome": "WELCOME TO PRISM",
+    "lobby_rules": "",
+    "entrance_welcome": "EVERYONE'S ON THE LIST",
+    "entrance_rules": "",
+    "bar_menu": "",
+    "pool_bar_menu": "",
+    "vending_header": "",
+    "prism_air_banner": "",
+    "cinema_now_showing": "",
+    "dj_led_logo": "",
+    "street_sign": "",
+    "photo_tag": "#PRISMVRC",
+    "helipad_sub": "",
+    "grotto_sub": "",
+    "treehouse_hint": "",
+    "sign_you_belong": "",
+    "sign_be_you": "",
+    "sign_love_wins": "",
+    "sign_love_is_love": "",
+    "cap_lobby_loveislove": "",
+    "cap_lobby_stonewall": "",
+    "cap_lounge_transjoy": "",
+    "cap_halos_prism": "",
+    "cap_quiet_prism": "",
+    "bb_20": "",
+    "bb_60": "",
+    "bb_90": "",
+    "bb_120": "",
+    "bb_245": "",
+    "bb_270": "",
+    "bb_300": "",
+    "bb_335": ""
+  },
+  "event": {
+    "title": "",
+    "when": "",
+    "lines": [],
+    "showFlyer": true
+  },
+  "announcement": "",
+  "posters": {
+    "poster-01": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-02": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-03": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-04": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-05": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-06": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-07": {
+      "on": true,
+      "caption": ""
+    },
+    "poster-08": {
+      "on": true,
+      "caption": ""
+    }
+  },
+  "features": {
+    "prismAir": true,
+    "haze": true,
+    "prideTunnel": true,
+    "footstepGlow": true,
+    "kaiPosters": true,
+    "decor": true,
+    "billboards": true,
+    "lasers": true
+  }
+}
