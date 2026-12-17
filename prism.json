@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-17T21:48:31Z",
+  "updated": "2026-12-17T21:54:11Z",
   "theme": "Default",
   "signs": {
     "lobby_welcome": "WELCOME TO PRISM",
@@ -46,35 +46,48 @@
   "posters": {
     "poster-01": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-02": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-03": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-04": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-05": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-06": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-07": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
     },
     "poster-08": {
       "on": true,
-      "caption": ""
+      "caption": "",
+      "custom": false
+    },
+    "flyer": {
+      "on": true,
+      "caption": "",
+      "custom": false
     }
   },
   "features": {
